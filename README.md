@@ -14,7 +14,6 @@ WomenTechMakers is a global initiative led by Google to provide visibility, comm
 ## 🛠️ Tech Stack
 - **Frontend**: React, Tailwind CSS
 - **Backend**: Node.js, Express.js
-- **Database**: MongoDB
 - **Hosting**: Render (or other preferred platform)
 
 ## 🚀 Getting Started
