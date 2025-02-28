@@ -1,1 +1,23 @@
+@import "https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;700&display=swap";
 @import "tailwindcss";
+ 
+@theme {
+  --font-sans: "Google Sans", sans-serif;
+
+  /* Green Shades */
+  --color-42f5c3: #42F5C3;
+  --color-16e7b4: #16E7B4;
+  --color-1ce9b6: #1CE9B6;
+  --color-03bda3: #03BDA3;
+  --color-24cc9c: #24CC9C;
+
+  /* Blue Shades */
+  --color-6cd0f2: #6CD0F2;
+  --color-50c1f5: #50C1F5;
+  --color-4fc3f7: #4FC3F7;
+  --color-32a2cc: #32A2CC;
+  --color-2b6ed1: #2B6ED1;
+
+  /* Neutral */
+  --color-ffffff: #FFFFFF;
+}
