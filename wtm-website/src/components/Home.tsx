@@ -17,9 +17,9 @@ function Home() {
         </div>
         <div className='absolute z-0 w-full h-full flex flex-col justify-center items-center '>
             <div className="text-6xl text-000 grid grid-cols-[max-content_max-content] grid-rows-2 gap-6 gap-y-8 mt-auto">
-                <h1 className='justify-self-end'>Together We</h1>
-                <h1 className='text-7xl font-semibold bg-gradient-to-r from-[#4FC3F7] to-[#16E7B4] bg-clip-text text-transparent w-fit'>Thrive</h1> 
-                <h1 className='col-start-2'>Learn, connect and grow</h1>
+                <h1 className='justify-self-end to-right-animate'>Together We</h1>
+                <h1 className='text-7xl font-semibold bg-gradient-to-r from-[#4FC3F7] to-[#16E7B4] bg-clip-text text-transparent w-fit to-right-animate'>Thrive</h1> 
+                <h1 className='col-start-2 to-right-animate'>Learn, connect and grow</h1>
             </div>
            <div className='mt-auto flex justify-center items-center gap-4 overflow-hidden transition duration-1000 ease-in-out'>
              {images.map((img, i) => (
