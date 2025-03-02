@@ -16,17 +16,15 @@ function Home() {
             <img src={gradient} alt="gradient" className='absolute -z-10 ' />
         </div>
         <div className='absolute z-0 w-full h-full flex flex-col justify-center items-center '>
-            <div className="text-6xl text-000 grid grid-cols-[max-content_max-content] grid-rows-2 gap-6 gap-y-8 mt-auto">
-                <h1 className='justify-self-end to-right-animate'>Together We</h1>
-                <h1 className='text-7xl font-semibold bg-gradient-to-r from-[#4FC3F7] to-[#16E7B4] bg-clip-text text-transparent w-fit to-right-animate'>Thrive</h1> 
-                <h1 className='col-start-2 to-right-animate'>Learn, connect and grow</h1>
+            <div className="xl:text-6xl lg:text-5xl md:text-3xl text-xl max-sm:flex  max-sm:flex-col max-sm:justify-center max-sm:items-center max-sm:gap-1 max-sm:p-4 text-000 md:grid grid-cols-[max-content_max-content] grid-rows-2 gap-6 gap-y-8  mt-auto">
+                <h1 className='md:justify-self-end to-right-animate '>Together We</h1>
+                <h1 className='xl:text-7xl lg:text-6xl md:text-4xl text-2xl font-semibold bg-gradient-to-r from-[#4FC3F7] to-[#16E7B4] bg-clip-text text-transparent w-fit to-right-animate'>Thrive</h1> 
+                <h1 className='md:col-start-2 to-right-animate '>Learn, connect and grow</h1>
             </div>
-           <div className='scroll-container mt-auto flex justify-center items-center gap-4 overflow-hidden transition duration-1000 ease-in-out '>
-            <div className="scroll-track">
+           <div className='mt-auto flex justify-center items-center gap-4 overflow-hidden transition duration-1000 ease-in-out '>
              {images.map((img, i) => (
-                 <img src={img} key={i} alt="wtm" className={`w-xl`}/>
+                 <img src={img} key={i} alt="wtm" className={`w-96 ${i !== 1 ? 'scale-75 opacity-70' : ''}`}/>
              ))}
-             </div>
            </div>
         </div>
 
