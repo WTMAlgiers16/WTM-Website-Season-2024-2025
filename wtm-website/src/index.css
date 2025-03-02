@@ -70,7 +70,9 @@
   animation: to-left-animation 1s linear ;
 }
 
-
+.scroll-animate{
+  animation: scroll 30s linear infinite;
+}
 
 @keyframes to-right-animation {
   0% {
@@ -101,41 +103,25 @@
   }
 }
 
-/* src/index.css or src/globals.css */
-/* .scroll-container {
-  width: 100%;
-  overflow: hidden;
-  position: relative;
-}
-
-.scroll-track {
-  display: flex;
-  gap: 4rem;
-  animation: scroll 10s linear infinite; 
-  white-space: nowrap;
-}
-
 @keyframes scroll {
-  from {
-    transform: translateX(0);
-  }
   to {
-    transform: translateX(-50%);
+    left: -13rem 
   }
 }
 
-.scroll-track img {
-  transition: transform 0.3s ease, opacity 0.3s ease;
-  border-radius: 20px;
-
+@media (width >= 48rem /* 768px */) {
+  @keyframes scroll {
+    to {
+      left: -18rem 
+    }
+  }
 }
 
-.scroll-track img:hover {
-  transform: scale(1.1);
-  opacity: 1;
-} */
-
-
-
-
+@media (width >= 64rem /* 1024px */) {
+  @keyframes scroll {
+    to {
+      left: -24rem 
+    }
+  }
+}
 
