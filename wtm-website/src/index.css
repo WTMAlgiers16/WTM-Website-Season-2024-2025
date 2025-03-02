@@ -71,5 +71,41 @@
   }
 }
 
+/* src/index.css or src/globals.css */
+.scroll-container {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.scroll-track {
+  display: flex;
+  gap: 4rem; /* Adjust spacing */
+  animation: scroll 10s linear infinite; /* Adjust speed here */
+  white-space: nowrap;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.scroll-track img {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  border-radius: 20px;
+
+}
+
+.scroll-track img:hover {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+
+
 
 

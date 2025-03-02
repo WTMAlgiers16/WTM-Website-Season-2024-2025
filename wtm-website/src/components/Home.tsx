@@ -21,10 +21,12 @@ function Home() {
                 <h1 className='text-7xl font-semibold bg-gradient-to-r from-[#4FC3F7] to-[#16E7B4] bg-clip-text text-transparent w-fit to-right-animate'>Thrive</h1> 
                 <h1 className='col-start-2 to-right-animate'>Learn, connect and grow</h1>
             </div>
-           <div className='mt-auto flex justify-center items-center gap-4 overflow-hidden transition duration-1000 ease-in-out'>
+           <div className='scroll-container mt-auto flex justify-center items-center gap-4 overflow-hidden transition duration-1000 ease-in-out '>
+            <div className="scroll-track">
              {images.map((img, i) => (
-                 <img src={img} key={i} alt="wtm" className={`w-xl  ${ i !== 1 ? 'scale-75 opacity-70' : ''}`}/>
+                 <img src={img} key={i} alt="wtm" className={`w-xl`}/>
              ))}
+             </div>
            </div>
         </div>
 
