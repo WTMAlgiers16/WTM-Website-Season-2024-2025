@@ -3,11 +3,11 @@ import gradient from '../assets/radial-gradient.svg'
 import home1 from '../assets/home-imgs/home1.png'
 import home2 from '../assets/home-imgs/home2.png'
 import home3 from '../assets/home-imgs/home3.png'
-import { useCallback, useEffect, useState } from 'react'
+import {useState } from 'react'
 
 function Home() {
     
-  const {images} = useImages([home1, home2, home3], 10000)
+  const [images, setImages] = useState([home1,home2, home3])
 
   return (
     <div className="flex justify-center items-center relative -z-30">
@@ -16,17 +16,15 @@ function Home() {
             <img src={gradient} alt="gradient" className='absolute -z-10 ' />
         </div>
         <div className='absolute z-0 w-full h-full flex flex-col justify-center items-center '>
-            <div className="text-6xl text-000 grid grid-cols-[max-content_max-content] grid-rows-2 gap-6 gap-y-8 mt-auto">
-                <h1 className='justify-self-end to-right-animate'>Together We</h1>
-                <h1 className='text-7xl font-semibold bg-gradient-to-r from-[#4FC3F7] to-[#16E7B4] bg-clip-text text-transparent w-fit to-right-animate'>Thrive</h1> 
-                <h1 className='col-start-2 to-right-animate'>Learn, connect and grow</h1>
+            <div className="xl:text-6xl lg:text-5xl md:text-3xl text-xl max-md:flex  max-md:flex-col max-md:justify-center max-md:items-center max-md:gap-1 max-md:p-4  text-000  md:grid grid-cols-[max-content_max-content] grid-rows-2 gap-6 gap-y-8 md:p-6 lg:p-0 mt-auto">
+                <h1 className='md:justify-self-end to-right-animate '>Together We</h1>
+                <h1 className='xl:text-7xl lg:text-6xl md:text-4xl text-2xl font-semibold bg-gradient-to-r from-[#4FC3F7] to-[#16E7B4] bg-clip-text text-transparent w-fit to-right-animate'>Thrive</h1> 
+                <h1 className='md:col-start-2 to-right-animate '>Learn, connect and grow</h1>
             </div>
-           <div className='scroll-container mt-auto flex justify-center items-center gap-4 overflow-hidden transition duration-1000 ease-in-out '>
-            <div className="scroll-track">
+           <div className='mt-auto lg:h-96 md:h-72 h-52 w-full overflow-hidden gap-4 relative '>
              {images.map((img, i) => (
-                 <img src={img} key={i} alt="wtm" className={`w-xl`}/>
+                <img src={img} key={i} alt="wtm" className={`absolute left-full lg:w-96 lg:h-96  md:w-72 md:h-72 w-52 h-52 md:object-cover object-contain object-center scroll-animate `} style={{ animationDelay: `${30 / images.length * (images.length - (i+1) ) * -1}s` }} />
              ))}
-             </div>
            </div>
         </div>
 
@@ -36,17 +34,3 @@ function Home() {
 
 export default Home
 
-const useImages = (imagesArray: Array<string>, duration: number)=>{
-    const [images, setImages] = useState(imagesArray)
-    
-    const next = useCallback(() => {
-        setImages(prev => [...prev.slice(1), prev[0]]);
-    }, []);
-
-    useEffect(() => {
-        const interval = setInterval(next, duration);
-        return () => clearInterval(interval); // Clean up on unmount
-    }, [next]); 
-    
-    return {images}
-}
