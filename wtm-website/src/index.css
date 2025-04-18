@@ -1,4 +1,7 @@
 @import "tailwindcss";
+ @import 'swiper/css';
+ @import 'swiper/css/autoplay';
+ @import 'swiper/css/effect-coverflow'; 
  
 
 @font-face {
@@ -125,3 +128,61 @@
   }
 }
 
+.carousel-container {
+  width: 80%; /* Adjust as necessary */
+  margin: 0 auto; /* Center the carousel */
+  padding: 20px;
+  overflow: hidden; /* Prevent overflow issues */
+  position: relative;
+}
+
+.slick-slider {
+  width: 100%;
+}
+
+.event-card {
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  margin: 0 auto; /* Ensure the event card is centered */
+}
+
+.event-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.event-info {
+  padding: 15px;
+}
+
+.event-info h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.event-info p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.slick-prev,
+.slick-next {
+  background-color: #007bff;
+  color: white;
+  border-radius: 50%;
+  padding: 10px;
+}
+.slick-prev:before,
+.slick-next:before {
+  display: none !important;
+}
+
+
+.slick-prev:hover,
+.slick-next:hover {
+  background-color: #0056b3;
+}

@@ -3,7 +3,7 @@ import stars from '../assets/stars.svg'
 import stars2 from '../assets/stars2.svg'
 function About() {
   return (
-    <div className='relative'>
+    <div className='relative' id='about'>
         <div className="flex flex-col gap-16 justify-center items-center m-14 relative ">
             <h1 className="text-6xl max-lg:text-4xl  text-000 text-center block-animate">About <span className="text-4fc3f7">WTM Algiers</span></h1>
             <div className="flex max-lg:flex-col max-lg:gap-8 gap-12 justify-center items-center block-animate">

@@ -1,6 +1,6 @@
 export default function Contact() {
     return (
-    <div className='w-4/5 block-animate ml-32'>
+    <div className='w-4/5 block-animate ml-32' id="contact">
         <h1 className="text-6xl text-center ">Contact <span className="text-[#42F5C3]">Us</span></h1>
         <p className='text-center text-gray-500 text-xl'>If you have any suggestions or you want get in touch with us here where you can find us  </p>
         <div className='flex w-full p-8 gap-4 justify-around'>

@@ -10,7 +10,7 @@ function Home() {
   const [images] = useState([home1,home2, home3])
 
   return (
-    <div className="flex justify-center items-center relative -z-30">
+    <div className="flex justify-center items-center relative -z-30" id='home'>
         <div className='flex justify-center items-center relative -z-20'>
             <img src={grid} alt="grid" />
             <img src={gradient} alt="gradient" className='absolute -z-10 ' />
@@ -22,9 +22,43 @@ function Home() {
                 <h1 className='md:col-start-2 to-right-animate '>Learn, connect and grow</h1>
             </div>
            <div className='mt-auto lg:h-96 md:h-72 h-52 w-full overflow-hidden gap-4 relative '>
-             {images.map((img, i) => (
-                <img src={img} key={i} alt="wtm" className={`absolute left-full lg:w-96 lg:h-96  md:w-72 md:h-72 w-52 h-52 md:object-cover object-contain object-center scroll-animate `} style={{ animationDelay: `${30 / images.length * (images.length - (i+1) ) * -1}s` }} />
-             ))}
+           {images.map((img, i) => {
+              const centerIndex = Math.floor(images.length / 2);
+              const distanceFromCenter = Math.abs(i - centerIndex);
+              const zIndex = 10 - distanceFromCenter;
+
+              // Width and height based on position
+              let width = 500;  // default width for middle (in px)
+              let height = 300;
+
+              if (distanceFromCenter === 1) {
+                width = 500;
+                height = 300;
+              } else if (distanceFromCenter >= 2) {
+                width = 500;
+                height = 300;
+              }
+
+              return (
+                <img
+                  src={img}
+                  key={i}
+                  alt="wtm"
+                  className={`absolute left-full 
+                              transition-all duration-700 ease-out 
+                              object-cover object-center 
+                              scroll-animate`}
+                  style={{
+                    width: `${width}px`,
+                    height: `${height}px`,
+                    zIndex: zIndex,
+                    animationDelay: `${(30 / images.length) * (images.length - (i + 1)) * -1}s`,
+          }}
+        />
+      );
+   })}
+
+
            </div>
         </div>
 
