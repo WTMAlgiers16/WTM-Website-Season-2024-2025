@@ -7,7 +7,7 @@ import {useState } from 'react'
 
 function Home() {
     
-  const [images, setImages] = useState([home1,home2, home3])
+  const [images] = useState([home1,home2, home3])
 
   return (
     <div className="flex justify-center items-center relative -z-30">
