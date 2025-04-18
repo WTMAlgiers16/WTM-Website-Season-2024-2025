@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom'; // Assuming you want to link to some pages
 
 const Footer = () => {

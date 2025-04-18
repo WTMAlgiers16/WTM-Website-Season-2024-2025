@@ -1,4 +1,3 @@
-import React from 'react';
 import Slider from 'react-slick';
 import { Link } from 'react-router-dom';  // Assuming you're using react-router for navigation
 import iwd from '../assets/iwd24.png';

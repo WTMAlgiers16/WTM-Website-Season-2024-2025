@@ -1,4 +1,3 @@
-import React from 'react';
 import { useParams } from 'react-router-dom';
 import iwd from '../assets/iwd24.png';
 import manageit from '../assets/manageit.png';
