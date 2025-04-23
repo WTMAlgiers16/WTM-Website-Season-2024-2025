@@ -69,7 +69,7 @@ const EventsCarousel = () => {
           {
             breakpoint: 1024,
             settings: {
-              slidesToShow: 2,
+              slidesToShow: 1,
             },
           },
           {
@@ -81,7 +81,7 @@ const EventsCarousel = () => {
         ],
       };
   return (
-    <section className="py-16" id="events">
+    <section className="py-16 px-4" id="events">
       <div className="max-w-6xl mx-auto px-4 relative">
   <h2 className="text-3xl font-bold text-center mb-12">
     Our <span className='text-blue-500'>Events</span> & <span className="text-[#42F5C3]">Projects</span>
