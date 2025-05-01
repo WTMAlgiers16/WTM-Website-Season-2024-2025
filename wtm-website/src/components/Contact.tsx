@@ -1,47 +1,111 @@
+
+import{ useState } from 'react';
+
 export default function Contact() {
-    return (
-    <div className='w-4/5 block-animate ml-32' id="contact">
-        <h1 className="text-6xl text-center ">Contact <span className="text-[#42F5C3]">Us</span></h1>
-        <p className='text-center text-gray-500 text-xl'>If you have any suggestions or you want get in touch with us here where you can find us  </p>
-        <div className='flex w-full p-8 gap-4 justify-around'>
-            <div className='bg-white text-2xl p-8 flex justify-center flex-col shadow-xl w-3/5 rounded-[20px]'>
-            <input className='border-1 pl-4 border-gray-300 rounded-lg ' placeholder='Your Name' type='text'/><br></br>
-            <input className='border-1 pl-4 border-gray-300 rounded-lg' placeholder='Your Email Address' type='email'/><br></br>
-            <input className='border-1 pl-4 border-gray-300 rounded-lg' placeholder='Your Message' type='text'/><br></br>
-            <div className='w-full flex justify-center'>
-            <input className='rounded-lg text-white w-1/2 bg-[#42F5C3]' type="submit" value="Submit"/>
-            </div>
-            </div>
-          <div className='bg-[#50C1F5] text-white text-sm w-2/5 pt-8 pl-8 rounded-[20px]'>
-          <div className="flex flex-col gap-8 ">
-            <div className="flex items-center space-x-3">
-              <img src="mail.png" alt="Email" className="w-8 h-8" />
-              <span>wtm.algeries@esi.dz</span>
-            </div>
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    message: '',
+  });
 
-            <div className="flex items-center space-x-3">
-              <img src="/location.png" alt="Location" className="w-8 h-8" />
-              <p>Ecole Supérieure d’Informatique.<br/> Oued Semar</p>
-              
-            </div>
+  const handleChange = (e: any) =>
+    setFormData({ ...formData, [e.target.name]: e.target.value });
 
-            <div className="flex items-start space-x-3">
-              <img src="/phone.png" alt="Phone" className="w-8 h-8" />
+  const handleSubmit = (e: any) => {
+    e.preventDefault();
+
+    const mailtoLink = `mailto:wtm.algeries@esi.dz?subject=Contact from ${formData.name}&body=${formData.message}%0AFrom: ${formData.email}`;
+    window.location.href = mailtoLink;
+  };
+
+  return (
+    <div className="w-full px-6 py-16 bg-gray-50 block-animate" id="contact">
+      <h1 className="text-5xl font-bold text-center mb-4">
+        Contact <span className="text-[#42F5C3]">Us</span>
+      </h1>
+      <p className="text-center text-gray-500 text-lg mb-10">
+        If you have any suggestions or want to get in touch, here’s how to find us:
+      </p>
+      <div className="flex flex-col lg:flex-row gap-10 max-w-6xl mx-auto">
+        {/* Contact Form */}
+        <form
+          onSubmit={handleSubmit}
+          className="bg-white p-8 shadow-xl rounded-2xl w-full lg:w-3/5 space-y-6"
+        >
+          <input
+            name="name"
+            value={formData.name}
+            onChange={handleChange}
+            type="text"
+            placeholder="Your Name"
+            className="w-full border border-gray-300 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#42F5C3]"
+            required
+          />
+          <input
+            name="email"
+            value={formData.email}
+            onChange={handleChange}
+            type="email"
+            placeholder="Your Email Address"
+            className="w-full border border-gray-300 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#42F5C3]"
+            required
+          />
+          <textarea
+            name="message"
+            value={formData.message}
+            onChange={handleChange}
+            placeholder="Your Message"
+            rows={5}
+            className="w-full border border-gray-300 px-4 py-3 rounded-lg resize-none focus:outline-none focus:ring-2 focus:ring-[#42F5C3]"
+            required
+          ></textarea>
+          <div className="text-center">
+            <button
+              type="submit"
+              className="bg-[#42F5C3] text-white font-semibold px-6 py-3 rounded-lg hover:bg-[#32e4b0] transition"
+            >
+              Submit
+            </button>
+          </div>
+        </form>
+        <div className="bg-[#50C1F5] text-white p-8 rounded-2xl w-full lg:w-2/5 space-y-6">
+          <div className="space-y-6">
+            <div className="flex items-center gap-3">
+              <img src="/mail.png" alt="Email" className="w-6 h-6" />
+              <span className="text-base">wtm.algeries@esi.dz</span>
+            </div>
+            <div className="flex items-center gap-3">
+              <img src="/location.png" alt="Location" className="w-6 h-6" />
+              <p className="text-base">Ecole Supérieure d’Informatique, Oued Semar</p>
+            </div>
+            <div className="flex items-start gap-3">
+              <img src="/phone.png" alt="Phone" className="w-6 h-6 mt-1" />
               <div>
                 <p>(+213)-123456789</p>
                 <p>(+213)-123456789</p>
               </div>
             </div>
-
           </div>
 
-            <div className="flex justify-center space-x-4 mt-12">
-              <img src='/fb.png' alt="Facebook" className="w-6 h-6" />
-              <img src="/linkedin.png" alt="LinkedIn" className="w-6 h-6" />
-              <img src="/ig.png" alt="Instagram" className="w-6 h-6" />
-            </div>
-        </div> 
+          {/* Social Media */}
+          <div className="flex justify-center space-x-4 mt-10">
+            <img src="/fb.png" alt="Facebook" className="w-6 h-6 hover:scale-110 cursor-pointer" />
+            <img src="/linkedin.png" alt="LinkedIn" className="w-6 h-6 hover:scale-110 cursor-pointer" />
+            <img src="/ig.png" alt="Instagram" className="w-6 h-6 hover:scale-110 cursor-pointer" />
+          </div>
+          <div className="mt-4 w-full h-48 rounded-lg overflow-hidden">
+            <iframe
+              title="WTM Location Map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3235.257692739743!2d3.103987214741998!3d36.71316477996479!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fa5fe3fc3e6c3%3A0xe0f4d3b6e9f2ecb5!2sESI%20Alger!5e0!3m2!1sen!2sdz!4v1713449403343!5m2!1sen!2sdz"
+              width="100%"
+              height="100%"
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
       </div>
     </div>
-  )
+  );
 }

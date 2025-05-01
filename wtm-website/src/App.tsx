@@ -8,6 +8,7 @@ import EventDetails from './components/EventDetails';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
+import PartnersCarousel from "./components/PartnersCarousel";
 import Footer from './components/Footer';
 
 function App() {
@@ -26,6 +27,7 @@ function App() {
               <About />
               <StatsSection />
               <EventsCarousel />
+              <PartnersCarousel />
               <Contact />
 
             </>

@@ -186,3 +186,30 @@
 .slick-next:hover {
   background-color: #0056b3;
 }
+
+.partners-carousel-container {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.partner-logo-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px; /* adjust as needed */
+  padding: 0; /* remove extra space */
+  margin: 0;   /* ensure no spacing between slides */
+}
+
+.partner-logo {
+  max-height: 100%;
+  max-width: 90%; /* leave a bit of breathing room */
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Optional: override slick-slide spacing */
+.slick-slide {
+  margin: 0;
+  padding: 0;
+}
