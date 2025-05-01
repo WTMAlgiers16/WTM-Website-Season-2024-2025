@@ -87,6 +87,18 @@ export default function Contact() {
             </div>
           </div>
 
+            <div className="flex justify-center space-x-4 mb-8 mt-12">
+            <a href="https://facebook.com/WomenTechmakersAlgiers" target="_blank" rel="noopener noreferrer" className="text-white">
+                 <FontAwesomeIcon size='2xl' icon={faSquareFacebook} />
+              </a>
+              <a href="https://linkedin.com/company/wtm-algiers" target="_blank" rel="noopener noreferrer" className="text-white">
+                 <FontAwesomeIcon icon={faLinkedin} size="2xl" />
+              </a>
+              <a href="https://instagram.com/wtm_algiers" target="_blank" rel="noopener noreferrer" className="text-white">
+                <FontAwesomeIcon icon={faInstagram} size="2xl" />
+              </a>
+            </div>
+        </div> 
           {/* Social Media */}
           <div className="flex justify-center space-x-4 mt-10">
             <img src="/fb.png" alt="Facebook" className="w-6 h-6 hover:scale-110 cursor-pointer" />

@@ -10,7 +10,7 @@ function Home() {
   const [images] = useState([home1,home2, home3])
 
   return (
-    <div className="flex justify-center items-center relative -z-30" id='home'>
+    <div className="flex justify-center items-center relative mt-16 md:mt-0 -z-30" id='home'>
         <div className='flex justify-center items-center relative -z-20'>
             <img src={grid} alt="grid" />
             <img src={gradient} alt="gradient" className='absolute -z-10 ' />

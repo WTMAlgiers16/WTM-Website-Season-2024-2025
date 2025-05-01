@@ -14,7 +14,7 @@ import Footer from './components/Footer';
 function App() {
   return (
     <Router>
-      <div className="flex flex-col gap-32">
+      <div className="flex flex-col gap-12 md:gap-32">
         {/* NavBar will be present on all pages */}
         <NavBar />
         
