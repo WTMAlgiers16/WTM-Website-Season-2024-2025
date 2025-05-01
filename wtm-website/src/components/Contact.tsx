@@ -1,5 +1,7 @@
 
 import{ useState } from 'react';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faSquareFacebook, faLinkedin, faInstagram } from '@fortawesome/free-brands-svg-icons';
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -118,6 +120,5 @@ export default function Contact() {
           </div>
         </div>
       </div>
-    </div>
   );
 }

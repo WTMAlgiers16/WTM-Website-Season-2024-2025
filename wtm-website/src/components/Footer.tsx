@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import {faSquareFacebook, faLinkedin, faInstagram} from '@fortawesome/free-brands-svg-icons'
+import {faSquareFacebook, faLinkedin, faInstagram} from '@fortawesome/free-brands-svg-icons' 
 const Footer = () => {
   return (
     <footer className="bg-blue-500 text-white px-4 py-8 mt-16">
