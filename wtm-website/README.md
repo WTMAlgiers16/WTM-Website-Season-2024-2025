@@ -1,54 +1,72 @@
-# React + TypeScript + Vite
+# WomenTechMakers (WTM) Website Revamp 2024-2025 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the **WomenTechMakers (WTM) Website Revamp** repository! 🎉 This project aims to modernize and enhance the online presence of the WomenTechMakers community, providing a seamless and engaging experience for users.
 
-Currently, two official plugins are available:
+## 🌟 About WomenTechMakers (WTM)
+WomenTechMakers is a global initiative led by Google to provide visibility, community, and resources for women in technology. Through this website, we aim to empower women, showcase events, and provide valuable resources.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎯 Project Goals
+- **Modern UI/UX**: Revamp the website with a fresh, accessible, and responsive design.
+- **Enhanced Performance**: Optimize speed and user experience.
+- **Community Engagement**: Improve collaboration and accessibility for members.
+- **SEO Optimization**: Ensure visibility and reach for the website.
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- **Frontend**: React, Tailwind CSS
+- **Backend**: Node.js, Express.js
+- **Hosting**: Render (or other preferred platform)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Getting Started
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+### Prerequisites
+Ensure you have the following installed:
+- Node.js (v16+)
+- Git
+- MongoDB (if using locally)
+
+### Installation
+```bash
+# Clone the repository
+git clone https://github.com/your-username/wtm-website-revamp.git
+
+# Navigate to the project folder
+cd wtm-website-revamp
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
+### Environment Variables
+Create a `.env` file in the root directory and add the required environment variables:
 ```
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
+
+## 🏗️ Contributing
+We welcome contributions from the community! Follow these steps to get involved:
+1. Fork the repository 🍴
+2. Create a new branch: `git checkout -b feature-branch`
+3. Commit your changes: `git commit -m 'Add a new feature'`
+4. Push to the branch: `git push origin feature-branch`
+5. Open a pull request 📩
+
+## 📌 Roadmap
+- [x] Setup project structure
+- [ ] Implement UI design
+- [ ] Connect backend APIs
+- [ ] Add authentication & user management
+- [ ] Deploy the website
+
+## 📜 License
+This project is open-source and available under the **MIT License**.
+
+## 🌐 Stay Connected
+- 🌍 [WTM Official Website](https://www.womentechmakers.com)
+- 📌 [WTM LinkedIn](https://www.linkedin.com/company/womentechmakers)
+- 🐦 [WTM Twitter](https://twitter.com/womentechmakers)
+
+💙 **Let's build an inclusive tech community together!**
